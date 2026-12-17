@@ -1,3 +1,4 @@
+// eslint-disable-next-line no-undef
 const app = require('./app');
 
 const port = 3000;

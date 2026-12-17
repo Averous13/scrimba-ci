@@ -1,3 +1,4 @@
+/* eslint-disable no-undef */
 const request = require('supertest');
 const { describe, it, expect } = require('@jest/globals');
 const app = require('./app');
